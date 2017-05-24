@@ -5,29 +5,13 @@
 * 16GB Disk
 
 # Network
-Each team have it's own private network.
-* Team1 : 10.0.1.0/24
-* Team2 : 10.0.2.0/24
-* Team3 : 10.0.3.0/24
-* Team4 : 10.0.4.0/24
-* Team5 : 10.0.5.0/24
-
-## Network Router Address
-* Team1 : 10.0.1.1
-* Team2 : 10.0.2.1
-* Team3 : 10.0.3.1
-* Team4 : 10.0.4.1
-* Team5 : 10.0.5.1
-
-## Local DNS Address
-* Team1 : 10.0.1.42
-* Team2 : 10.0.2.42
-* Team3 : 10.0.3.42
-* Team4 : 10.0.4.42
-* Team5 : 10.0.5.42
-
-## Service Address
-10.0.TeamNumber.100+ServiceID
+1. Team X’s router is at 10.0.10X.2.
+2. Team X’s bank service is at 10.0.10X.101.
+3. Team X’s shopping mall service is at 10.0.10X.102.
+4. Team X’s network operator service is at 10.0.10X.103.
+5. Team X’s notary service is at 10.0.10X.104.
+6. Team X’s government service is at 10.0.10X.105.
+7. Team X’s DNS cache is at 10.0.10X.42.
 
 # SSH
 * 143.248.37.212
